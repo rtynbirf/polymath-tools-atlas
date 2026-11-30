@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/polymath-tools-atlas"><img src="banner.png" width="100%" alt="polymath-tools-atlas — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/polymath-tools-atlas@main/repo-muse.svg" width="100%" alt="Муза polymath-tools-atlas: мастерская ДЮРЕР · ВИТРИНА, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 71 | 6 | 90 | 2026-11-28 | 1 |
+| 76 | 9 | 103 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# polymath-tools-atlas
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/polymath-tools-atlas"><img src="banner.png" width="100%" alt="polymath-tools-atlas — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # polymath-tools-atlas
 
