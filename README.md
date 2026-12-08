@@ -110,7 +110,7 @@ catalog.json                                         — 665 статей маш
 court-log.json                                       — 566 судовых записей (188 KB)
 scripts/                                             — 19 Python-скриптов для воспроизведения
   01_parse_catalog.py                                — парсер каталога + инструменты.txt
-  02_add_supplements.py                              — 107 дополнений от ПОЛИМАТа
+  02_add_supplements.py                              — 120 дополнений от ПОЛИМАТа
   03_polymath_agents.py                               — мультиагент (МАШИНА+ИИ+СУД+СЛОВАРЬ)
   04_retry_and_classify.py                           — retry + реклассификация
   10_add_rust_supplements.py                          — +99 Rust/Zig/Go супербыстрых
@@ -129,7 +129,7 @@ sha256sum -c MANIFEST_SHA256.txt
 
 # 2. Пересборка каталога с нуля
 python3 scripts/01_parse_catalog.py    # каталог из источников
-python3 scripts/02_add_supplements.py  # 107 дополнений
+python3 scripts/02_add_supplements.py  # 120 дополнений
 python3 scripts/03_polymath_agents.py  # мультиагент (нужен z-ai CLI + веб)
 
 # 3. Сборка HTML
@@ -144,7 +144,7 @@ python3 scripts/30_build_final.py      # polymath-final.html (единый)
 
 - Каталог пользователя (сообщение чата): 9 разделов, 195 записей
 - `инструменты.txt` (загружен пользователем): 6408 строк, 264 CLI-инструмента
-- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 107 инструментов
+- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)
 
 ## Границы
 
