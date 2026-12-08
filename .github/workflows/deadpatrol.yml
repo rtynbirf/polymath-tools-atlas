@@ -5,7 +5,7 @@ name: deadpatrol
 # Зона записи коммита — deadpatrol/ и liveness-поля; строки каталога не удаляются.
 on:
   schedule:
-    - cron: "45 5 * * *" * * 0"
+    - cron: "45 5 * * 0"
   workflow_dispatch:
 
 permissions:
